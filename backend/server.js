@@ -3,19 +3,11 @@ const cors = require('cors');
 require('dotenv').config();
 
 // Extract routers
-<<<<<<< HEAD
 const productRoutes = require('./src/routes/products');
 const authRoutes = require('./src/routes/authRoutes');
 const cartRoutes = require('./src/routes/cartRoutes');
 const orderRoutes = require('./src/routes/orderRoutes');
 const adminRoutes = require('./src/routes/adminRoutes');
-=======
-const productRoutes = require('./routes/products');
-const authRoutes = require('./routes/authRoutes');
-const cartRoutes = require('./routes/cartRoutes');
-const orderRoutes = require('./routes/orderRoutes');
-const adminRoutes = require('./routes/adminRoutes');
->>>>>>> a5b88857697892f8ca75ef6596ce5ef46e426a64
 
 const app = express();
 
